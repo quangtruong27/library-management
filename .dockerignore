@@ -1,0 +1,29 @@
+# Gradle
+.gradle
+build
+
+# IDE
+.idea
+*.iml
+*.iws
+*.ipr
+out
+
+# Git
+.git
+.gitattributes
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+.dockerignore
+Dockerfile
+docker-compose.yml
+
+# Environment
+.env
+
+# Documentation
+README.md
